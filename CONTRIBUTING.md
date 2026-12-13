@@ -26,8 +26,8 @@ Small, focused pull requests get reviewed fastest. For anything big, open an iss
 - Split `public/index.html` into separate JavaScript and CSS files so it is easier to work on
 - New maps or a new game mode
 - Bot improvements: smarter positioning, difficulty levels
-- Touch controls for phones and tablets
-- Accessibility: key remapping, colour-blind friendly team colours
+- Polish the touch controls on phones and tablets
+- Colour-blind friendly team colours
 
 Issues labelled **good first issue** are picked for newcomers.
 
